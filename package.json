@@ -1,6 +1,6 @@
 {
   "name": "dsh-pet-lan",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "桌面小窗：把柊舞缇娜的图片放到桌面上，按状态换图并显示气泡",
