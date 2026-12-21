@@ -2,6 +2,25 @@
 
 本文件记录 dsh-pet-lan 的版本变化（日期为 UTC+8）。
 
+## 0.1.3 — 2026-12-21
+
+### 改进
+
+- 路径不再写死：桌宠应用目录默认跟随 `DSH_HOME`（未设置时为 `~/.dsh/pet-lan`），可用 `DSH_PET_APP_DIR` 覆盖；Electron 依次查找 `DSH_PET_ELECTRON_PATH` 与 `<DSH_HOME>/electron/electron.exe`。
+- 心跳未设 `DSH_HOME` 时也回到 `~/.dsh/heart`；播报语音的 Node 依次尝试 `DSH_HEART_NODE`、当前运行时的 Node（非 Electron 时）、常见安装位置与 `PATH` 里的 `node.exe`。
+- 识屏与自省提示词不再写死名字：默认是中性的「桌面伙伴 / 用户」，可用 `DSH_PET_USER_NAME`、`DSH_PET_NAME` 定制。
+- README 增加架构图 `docs/architecture.png`（源文件 `docs/architecture.svg`）、环境变量表、调用示例与排障说明；明确本仓库只含宿主侧插件，桌宠 Electron 应用本体需自备，并写清接入约定。
+- 包描述改为中性表述。
+
+### 升级说明
+
+- 如果你的桌宠应用不在 `<DSH_HOME>/pet-lan`，请设置 `DSH_PET_APP_DIR` 指向实际目录。
+- 想要原本的拟人称呼，设置 `DSH_PET_NAME` 与 `DSH_PET_USER_NAME`；不设置就使用中性称呼。
+
+### 验证
+
+- `node --check lib/index.js`、`node --check lib/heart.js` 与宿主接口/心跳自检通过。
+
 ## 0.1.2 — 2026-12-21
 
 ### 安全

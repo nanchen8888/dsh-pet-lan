@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf5"/>
+      <stop offset="0.55" stop-color="#fbf5ef"/>
+      <stop offset="1" stop-color="#f6eef6"/>
+    </linearGradient>
+    <radialGradient id="blobA" gradientUnits="userSpaceOnUse" cx="1320" cy="20" r="520">
+      <stop offset="0" stop-color="#ffc2aa" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffc2aa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobB" gradientUnits="userSpaceOnUse" cx="40" cy="880" r="560">
+      <stop offset="0" stop-color="#bde8d7" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#bde8d7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blobC" gradientUnits="userSpaceOnUse" cx="730" cy="90" r="440">
+      <stop offset="0" stop-color="#e4d5ff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#e4d5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fffdfb"/>
+    </linearGradient>
+    <linearGradient id="boxA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3f5ff"/>
+      <stop offset="1" stop-color="#eef1ff"/>
+    </linearGradient>
+    <linearGradient id="boxB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5ef"/>
+      <stop offset="1" stop-color="#fff0ec"/>
+    </linearGradient>
+    <linearGradient id="life" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#202442"/>
+      <stop offset="0.55" stop-color="#262343"/>
+      <stop offset="1" stop-color="#34233e"/>
+    </linearGradient>
+    <radialGradient id="petGrad" cx="0.36" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#ffe4c9"/>
+      <stop offset="0.6" stop-color="#ffb8ab"/>
+      <stop offset="1" stop-color="#f58a8f"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="13" flood-color="#7a4f3a" flood-opacity="0.11"/>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <style>
+    text { font-family: 'Microsoft YaHei', 'Noto Sans SC', 'Segoe UI', sans-serif; }
+    .mono { font-family: 'Cascadia Mono', 'Consolas', 'Microsoft YaHei', monospace; }
+    .chip-blue { fill: #ffffff; stroke: #cfd8f0; stroke-width: 1; }
+  </style>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect width="1440" height="900" fill="url(#blobA)"/>
+  <rect width="1440" height="900" fill="url(#blobB)"/>
+  <rect width="1440" height="900" fill="url(#blobC)"/>
+
+  <!-- subtle decorative dots -->
+  <g fill="#d9b8a6" opacity="0.5">
+    <circle cx="1326" cy="176" r="2"/>
+    <circle cx="1350" cy="204" r="1.5"/>
+    <circle cx="1304" cy="212" r="1.5"/>
+    <circle cx="52" cy="232" r="1.5"/>
+    <circle cx="34" cy="270" r="2"/>
+    <circle cx="406" cy="168" r="1.8"/>
+    <circle cx="1090" cy="170" r="1.6"/>
+  </g>
+  <g fill="#b9a2d9" opacity="0.5">
+    <circle cx="1232" cy="116" r="1.8"/>
+    <circle cx="1164" cy="162" r="1.4"/>
+    <circle cx="32" cy="490" r="1.5"/>
+    <circle cx="1414" cy="374" r="1.5"/>
+  </g>
+
+  <!-- header -->
+  <rect x="64" y="44" width="232" height="34" rx="17" fill="rgba(255,108,88,0.09)" stroke="rgba(255,108,88,0.42)"/>
+  <text x="86" y="66" font-size="15" class="mono" fill="#bd4d3a" letter-spacing="1.5">DSH PLUGIN · v0.1.3</text>
+  <text x="64" y="126" font-size="58" font-weight="700" fill="#22213e" letter-spacing="-1">dsh-pet-lan</text>
+  <text x="64" y="166" font-size="21" fill="#6c627e">一只有节制的桌宠：会说、会看，也会安静。</text>
+  <rect x="1136" y="48" width="248" height="36" rx="18" fill="rgba(106,79,190,0.08)" stroke="rgba(128,102,201,0.38)"/>
+  <text x="1260" y="72" text-anchor="middle" font-size="14" fill="#6552a3">DeepSeek Harness 插件</text>
+  <line x1="56" y1="186" x2="1384" y2="186" stroke="rgba(124,96,86,0.16)"/>
+  <!-- little heartbeat motif -->
+  <path d="M890 110 h36 l10 -22 l18 46 l13 -32 l9 8 h48" fill="none" stroke="rgba(255,113,98,0.45)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- LEFT: pet process -->
+  <rect x="56" y="200" width="316" height="518" rx="24" fill="url(#card)" stroke="#eaded5" filter="url(#shadow)"/>
+  <circle cx="96" cy="237" r="15" fill="rgba(255,113,98,0.12)" stroke="#f3b3a3"/>
+  <text x="96" y="242" text-anchor="middle" font-size="12" class="mono" fill="#c2563f">01</text>
+  <text x="120" y="243" font-size="16" fill="#b04a39" letter-spacing="1">桌宠进程 · Electron</text>
+
+  <!-- mini desktop window -->
+  <rect x="82" y="264" width="264" height="218" rx="18" fill="#252542" stroke="#35355b"/>
+  <line x1="82" y1="290" x2="346" y2="290" stroke="#3a3a60"/>
+  <circle cx="99" cy="277" r="3.5" fill="#ff8b7b"/>
+  <circle cx="112" cy="277" r="3.5" fill="#ffd166"/>
+  <circle cx="125" cy="277" r="3.5" fill="#86dcb5"/>
+  <text x="142" y="281" font-size="11" class="mono" fill="#a9a9c9">pet-lan · 桌面小窗</text>
+
+  <rect x="238" y="296" width="94" height="34" rx="12" fill="#fffaf6" stroke="#efd9c8"/>
+  <text x="285" y="318" text-anchor="middle" font-size="12" fill="#5a4766">今天也在呢。</text>
+  <circle cx="268" cy="296" r="3" fill="#fffaf6"/>
+  <path d="M262 330 l-7 9 l16 -9 Z" fill="#fffaf6" stroke="#efd9c8" stroke-width="0.6"/>
+
+  <circle cx="210" cy="387" r="52" fill="#ff9e8e" opacity="0.25" filter="url(#soft)"/>
+  <circle cx="210" cy="387" r="46" fill="url(#petGrad)" stroke="#fff5ef" stroke-width="3"/>
+  <circle cx="193" cy="379" r="4.6" fill="#3a2948"/>
+  <circle cx="227" cy="379" r="4.6" fill="#3a2948"/>
+  <circle cx="194.6" cy="377.4" r="1.4" fill="#fff"/>
+  <circle cx="228.6" cy="377.4" r="1.4" fill="#fff"/>
+  <ellipse cx="180" cy="396" rx="9" ry="5" fill="#ff6b88" opacity="0.45"/>
+  <ellipse cx="240" cy="396" rx="9" ry="5" fill="#ff6b88" opacity="0.45"/>
+  <path d="M200 398 Q210 408 220 398" fill="none" stroke="#3a2948" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112 350 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 l6 -2.5 Z" fill="#ffe08a" opacity="0.9"/>
+  <circle cx="315" cy="382" r="3.5" fill="#9bd9c2"/>
+  <path d="M310 418 l2 4.5 l4.5 2 l-4.5 2 l-2 4.5 l-2 -4.5 l-4.5 -2 l4.5 -2 Z" fill="#c8b5ff" opacity="0.95"/>
+
+  <text x="82" y="520" font-size="14.5" fill="#4e4565">● 独立 Electron 窗口：可拖、可关</text>
+  <text x="82" y="550" font-size="14.5" fill="#4e4565">● 宿主启动时拉起，卸载时一并关闭</text>
+  <text x="82" y="580" font-size="14.5" fill="#4e4565">● 每 800ms 读一次 state.json</text>
+  <text x="82" y="608" font-size="13.5" fill="#7c708d">表情 / 气泡 / 状态，写入用原子替换</text>
+
+  <rect x="82" y="628" width="264" height="42" rx="12" fill="#fff3ea" stroke="#f2cdb1"/>
+  <text x="96" y="654" font-size="12" class="mono" fill="#8a5a47">DSH_PET_APP_DIR=&lt;应用目录&gt;</text>
+  <text x="82" y="698" font-size="12.5" fill="#8f7b80">没有应用或 Electron：只记日志，不影响宿主</text>
+
+  <!-- CENTER: host plugin -->
+  <rect x="392" y="200" width="630" height="518" rx="24" fill="url(#card)" stroke="#eaded5" filter="url(#shadow)"/>
+  <circle cx="434" cy="237" r="15" fill="rgba(118,91,207,0.1)" stroke="#c7b6ea"/>
+  <text x="434" y="242" text-anchor="middle" font-size="12" class="mono" fill="#6d5bd0">02</text>
+  <text x="458" y="243" font-size="16" fill="#6652b8" letter-spacing="1">宿主插件 · <tspan class="mono">lib/index.js</tspan> + <tspan class="mono">lib/heart.js</tspan></text>
+  <text x="422" y="298" font-size="27" font-weight="700" fill="#22213e">一张本机桥，一颗有节制的心</text>
+
+  <!-- A: HTTP bridge -->
+  <rect x="422" y="318" width="570" height="214" rx="16" fill="url(#boxA)" stroke="#dbe2f6"/>
+  <text x="444" y="348" font-size="16" font-weight="700" fill="#3d4bb5">A · 本地 HTTP 桥 <tspan class="mono" font-weight="400">/dsh-pet-7340/*</tspan></text>
+  <text x="970" y="348" text-anchor="end" font-size="13" fill="#767b9d">仅限本机</text>
+
+  <rect x="444" y="366" width="106" height="42" rx="10" class="chip-blue"/>
+  <text x="497" y="393" text-anchor="middle" font-size="13.5" fill="#2e3d8e">① 本机请求</text>
+  <text x="563" y="395" text-anchor="middle" font-size="19" fill="#9aa6cd">→</text>
+  <rect x="580" y="366" width="196" height="42" rx="10" fill="#ffffff" stroke="#7d8fdb" stroke-width="1.4"/>
+  <text x="678" y="393" text-anchor="middle" font-size="13.5" class="mono" fill="#25368d">② x-dsh-pet-token 校验</text>
+  <text x="790" y="395" text-anchor="middle" font-size="19" fill="#9aa6cd">→</text>
+  <rect x="806" y="366" width="164" height="42" rx="10" class="chip-blue"/>
+  <text x="888" y="393" text-anchor="middle" font-size="13.5" fill="#2e3d8e">③ 路由分发</text>
+
+  <rect x="444" y="421" width="190" height="28" rx="14" fill="#fff0f0" stroke="#f2b7b7"/>
+  <text x="539" y="440" text-anchor="middle" font-size="12.5" fill="#b04747">无 / 错 token → 401</text>
+  <text x="650" y="440" font-size="13" fill="#5f6284">不读请求体 · 不截屏 · 不说话</text>
+
+  <rect x="444" y="458" width="124" height="34" rx="9" class="chip-blue"/>
+  <text x="506" y="480" text-anchor="middle" font-size="12.5" class="mono" fill="#2e3d8e">broadcast / say</text>
+  <rect x="576" y="458" width="64" height="34" rx="9" class="chip-blue"/>
+  <text x="608" y="480" text-anchor="middle" font-size="12.5" class="mono" fill="#2e3d8e">heart</text>
+  <rect x="648" y="458" width="158" height="34" rx="9" class="chip-blue"/>
+  <text x="727" y="480" text-anchor="middle" font-size="12.5" class="mono" fill="#2e3d8e">look / eye / aware</text>
+  <rect x="814" y="458" width="130" height="34" rx="9" class="chip-blue"/>
+  <text x="879" y="480" text-anchor="middle" font-size="12.5" class="mono" fill="#2e3d8e">status / reload</text>
+  <text x="444" y="516" font-size="12.5" fill="#5f6284">token 每次宿主启动随机生成，和地址一起写进 bridge.json</text>
+
+  <!-- B: heartbeat loop -->
+  <rect x="422" y="548" width="570" height="150" rx="16" fill="url(#boxB)" stroke="#f5d6c6"/>
+  <text x="444" y="577" font-size="16" font-weight="700" fill="#b6503b">B · 心跳循环 <tspan class="mono" font-weight="400">lib/heart.js</tspan></text>
+  <text x="970" y="577" text-anchor="end" font-size="13" fill="#997265">每 4 分钟 tick</text>
+
+  <rect x="444" y="592" width="58" height="36" rx="9" fill="#ffffff" stroke="#f0c9b6"/>
+  <text x="473" y="615" text-anchor="middle" font-size="13" class="mono" fill="#a24d3a">tick</text>
+  <text x="514" y="617" text-anchor="middle" font-size="18" fill="#d3a08c">→</text>
+  <rect x="526" y="592" width="326" height="36" rx="9" fill="#ffffff" stroke="#f0c9b6"/>
+  <text x="689" y="615" text-anchor="middle" font-size="13" fill="#7a4638">安静时段 / 间隔 / 离开 / 额度 / 刚开口</text>
+  <text x="862" y="617" text-anchor="middle" font-size="18" fill="#d3a08c">→</text>
+  <rect x="874" y="592" width="96" height="36" rx="9" fill="#ffffff" stroke="#f0c9b6"/>
+  <text x="922" y="615" text-anchor="middle" font-size="13" fill="#7a4638">气泡 + 语音</text>
+
+  <text x="444" y="655" font-size="12.5" fill="#77525c">识屏只记 eyeCount，不占心跳每日额度；手动 force 也不占。</text>
+  <text x="444" y="678" font-size="12.5" fill="#77525c">每日额度在静默时段结束时重置。设置经白名单 patch 校验后保存。</text>
+
+  <!-- RIGHT: data & boundaries -->
+  <rect x="1042" y="200" width="342" height="518" rx="24" fill="url(#card)" stroke="#eaded5" filter="url(#shadow)"/>
+  <circle cx="1080" cy="237" r="15" fill="rgba(224,170,86,0.16)" stroke="#e9c793"/>
+  <text x="1080" y="242" text-anchor="middle" font-size="12" class="mono" fill="#a3742e">03</text>
+  <text x="1104" y="243" font-size="16" fill="#946a2e" letter-spacing="1">数据 &amp; 本地边界</text>
+  <text x="1068" y="298" font-size="26" font-weight="700" fill="#22213e">凭据、状态与边界</text>
+
+  <rect x="1068" y="318" width="290" height="58" rx="14" fill="#fff8ee" stroke="#f0dfc4"/>
+  <text x="1084" y="343" font-size="15" class="mono" font-weight="700" fill="#3d3852">bridge.json</text>
+  <text x="1084" y="364" font-size="12.5" fill="#756b80">随机 token + 地址 · 本机凭据勿提交</text>
+
+  <rect x="1068" y="386" width="290" height="58" rx="14" fill="#fff8ee" stroke="#f0dfc4"/>
+  <text x="1084" y="411" font-size="15" class="mono" font-weight="700" fill="#3d3852">state.json</text>
+  <text x="1084" y="432" font-size="12.5" fill="#756b80">临时文件 + rename · 桌宠每 800ms 读</text>
+
+  <rect x="1068" y="454" width="290" height="58" rx="14" fill="#fff8ee" stroke="#f0dfc4"/>
+  <text x="1084" y="479" font-size="15" class="mono" font-weight="700" fill="#3d3852">heart.json</text>
+  <text x="1084" y="500" font-size="12.5" fill="#756b80">规则与额度 · patch 白名单校验、越界夹紧</text>
+
+  <text x="1068" y="552" font-size="14" font-weight="700" fill="#4e4565">安全底线</text>
+  <text x="1068" y="580" font-size="13" fill="#655b76">● 无 / 错 token → 401，不执行处理</text>
+  <text x="1068" y="606" font-size="13" fill="#655b76">● 移除 ACAO * · 响应 no-store</text>
+  <text x="1068" y="632" font-size="13" fill="#655b76">● 路由异常 → 500 JSON，不抛给宿主</text>
+  <text x="1068" y="658" font-size="13" fill="#655b76">● 路径跟随 DSH_HOME；数据可定向</text>
+  <text x="1068" y="684" font-size="13" fill="#655b76">● 找不到 Electron / 应用 → 只记日志</text>
+
+  <!-- bottom: lifecycle -->
+  <rect x="56" y="736" width="1328" height="116" rx="20" fill="url(#life)"/>
+  <text x="84" y="766" font-size="14" fill="#ffd9a8" letter-spacing="1">一圈生命周期</text>
+  <rect x="84" y="780" width="178" height="46" rx="14" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="173" y="808" text-anchor="middle" font-size="14" fill="#fffaf3">DSH 启动</text>
+  <text x="284" y="809" text-anchor="middle" font-size="18" fill="#b9b1d6">→</text>
+  <rect x="300" y="780" width="248" height="46" rx="14" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="424" y="808" text-anchor="middle" font-size="14" fill="#fffaf3">随机 token → bridge.json</text>
+  <text x="566" y="809" text-anchor="middle" font-size="18" fill="#b9b1d6">→</text>
+  <rect x="584" y="780" width="220" height="46" rx="14" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="694" y="808" text-anchor="middle" font-size="14" fill="#fffaf3">拉起 Electron 桌宠</text>
+  <text x="826" y="809" text-anchor="middle" font-size="18" fill="#b9b1d6">→</text>
+  <rect x="844" y="780" width="256" height="46" rx="14" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="972" y="808" text-anchor="middle" font-size="14" fill="#fffaf3">心跳 / 识屏 / 说话</text>
+  <text x="1120" y="809" text-anchor="middle" font-size="18" fill="#b9b1d6">→</text>
+  <rect x="1138" y="780" width="218" height="46" rx="14" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="1247" y="808" text-anchor="middle" font-size="14" fill="#fffaf3">宿主卸载 → 全部停止</text>
+
+  <text x="56" y="884" font-size="13" class="mono" fill="#7c6f84">DeepSeek Harness · dsh-pet-lan 0.1.3 · MIT</text>
+  <text x="1384" y="884" text-anchor="end" font-size="13" fill="#7c6f84">独立桌宠应用不在本仓库内，用 DSH_PET_APP_DIR 指向它</text>
+</svg>
